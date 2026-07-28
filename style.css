@@ -1,0 +1,83 @@
+:root {
+  --bg: #060713;
+  --text: #eef1f8;
+  --muted: #9aa3bd;
+  --brand: #7c6cf6;
+  --accent: #22d3ee;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.12);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: "Inter", "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); overflow-x: hidden; }
+
+#bg { position: fixed; inset: 0; z-index: -1; display: block; }
+body::after { /* vignette to keep text readable over the 3D scene */
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 30%, transparent 40%, rgba(6,7,19,0.7) 100%);
+}
+
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 1.3rem 6vw; }
+.brand { font-weight: 800; font-size: 1.3rem; text-decoration: none; color: var(--text); }
+.brand span { color: var(--accent); }
+.nav nav { display: flex; gap: 1.8rem; }
+.nav nav a { color: var(--muted); text-decoration: none; font-size: .95rem; transition: color .2s; }
+.nav nav a:hover { color: var(--text); }
+
+/* Buttons */
+.btn { display: inline-block; padding: .8rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none; transition: transform .18s, box-shadow .2s; border: 1px solid transparent; }
+.btn.primary { color: #0a0b16; background: linear-gradient(135deg, var(--accent), var(--brand)); box-shadow: 0 10px 34px rgba(124,108,246,0.4); }
+.btn.primary:hover { transform: translateY(-3px); }
+.btn.ghost { color: var(--text); border-color: var(--glass-border); background: var(--glass); }
+.btn.ghost:hover { transform: translateY(-3px); border-color: var(--accent); }
+
+/* Hero */
+.hero { min-height: 88vh; display: grid; place-items: center; padding: 2rem 6vw; }
+.hero-card { text-align: center; padding: 3.2rem 3rem; max-width: 720px; }
+.badge { display: inline-block; padding: .35rem 1rem; border-radius: 999px; background: rgba(34,211,238,0.12); color: var(--accent); font-size: .82rem; margin-bottom: 1.4rem; }
+.hero h1 { font-size: clamp(3rem, 8vw, 5rem); letter-spacing: -.03em; font-weight: 800; line-height: 1; }
+.role { font-size: 1.3rem; margin: 1rem 0 .4rem; min-height: 1.6em; background: linear-gradient(120deg, var(--accent), var(--brand)); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+.tagline { color: var(--muted); max-width: 500px; margin: 0 auto 2rem; font-size: 1.05rem; }
+.cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* Sections */
+.section { max-width: 1080px; margin: 0 auto; padding: 4rem 6vw; }
+.section-title { text-align: center; font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 2.4rem; letter-spacing: -.02em; }
+.section .glass { padding: 2.2rem; }
+.section h2 { font-size: 1.7rem; margin-bottom: 1rem; letter-spacing: -.02em; }
+.section p { color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
+
+/* Projects */
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.3rem; }
+.proj { padding: 1.8rem; text-decoration: none; color: var(--text); transition: transform .2s, border-color .2s; display: block; }
+.proj:hover { transform: translateY(-6px); border-color: var(--accent); }
+.proj-emoji { font-size: 2rem; }
+.proj h3 { margin: .7rem 0 .5rem; font-size: 1.25rem; }
+.proj p { color: var(--muted); font-size: .95rem; }
+.tags { display: inline-block; margin-top: .9rem; color: var(--accent); font-size: .82rem; font-family: ui-monospace, monospace; }
+
+/* Stack */
+.stack { text-align: center; }
+.stack img { max-width: 100%; }
+
+/* Contact */
+.contact { text-align: center; padding: 3rem 2rem; }
+.contact p { margin: .6rem 0 1.6rem; }
+
+.footer { text-align: center; padding: 2.5rem 6vw; color: var(--muted); font-size: .88rem; }
+
+@media (max-width: 780px) {
+  .nav nav { display: none; }
+  .grid { grid-template-columns: 1fr; }
+}

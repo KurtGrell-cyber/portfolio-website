@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurt Grell — Python & Automation Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Three.js animated background -->
+  <canvas id="bg"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="#">KG<span>.dev</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="glass hero-card">
+      <span class="badge">● Available for freelance</span>
+      <h1>Kurt Grell</h1>
+      <p class="role" id="typed"></p>
+      <p class="tagline">I build reliable backends, Discord bots, and automation tools —
+        clean code that just works.</p>
+      <div class="cta">
+        <a href="#work" class="btn primary">View my work</a>
+        <a href="#contact" class="btn ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="glass">
+      <h2>About</h2>
+      <p>I'm a Python &amp; Lua developer focused on backend systems, automation, and bots.
+        I care about clean architecture, tested code, and shipping tools people actually use.
+        Recently I've been building open-source projects across Discord frameworks, monitoring
+        dashboards, encryption tools, and AI-powered developer utilities.</p>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <h2 class="section-title">Selected Work</h2>
+    <div class="grid">
+      <a class="glass proj" href="https://github.com/KurtGrell-cyber/discord-forge">
+        <span class="proj-emoji">🤖</span>
+        <h3>discord-forge</h3>
+        <p>Modular Discord bot framework — moderation, tickets, economy & AI chat.</p>
+        <span class="tags">Python · discord.py · SQLite</span>
+      </a>
+      <a class="glass proj" href="https://github.com/KurtGrell-cyber/serverpulse">
+        <span class="proj-emoji">📊</span>
+        <h3>serverpulse</h3>
+        <p>Real-time VPS monitoring dashboard over WebSocket with alerts.</p>
+        <span class="tags">FastAPI · psutil · JS</span>
+      </a>
+      <a class="glass proj" href="https://github.com/KurtGrell-cyber/lockbox">
+        <span class="proj-emoji">🔐</span>
+        <h3>lockbox</h3>
+        <p>Authenticated file encryption CLI — AES-256-GCM + scrypt, tested.</p>
+        <span class="tags">Python · cryptography</span>
+      </a>
+      <a class="glass proj" href="https://github.com/KurtGrell-cyber/codesage">
+        <span class="proj-emoji">🧠</span>
+        <h3>codesage</h3>
+        <p>AI code assistant for your terminal — explain, fix, review, generate.</p>
+        <span class="tags">Python · Claude API</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="stack" class="section">
+    <h2 class="section-title">Tech Stack</h2>
+    <div class="glass stack">
+      <img src="https://skillicons.dev/icons?i=python,lua,js,ts,fastapi,flask,postgres,sqlite,docker,linux,git,vscode&theme=dark&perline=6" alt="Tech stack" />
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="glass contact">
+      <h2>Let's build something.</h2>
+      <p>Open to freelance projects, collaboration, and backend / automation work.</p>
+      <a href="mailto:kurtegrell@gmail.com" class="btn primary">kurtegrell@gmail.com</a>
+    </div>
+  </section>
+
+  <footer class="footer">© 2026 Kurt Grell · Built with Three.js, HTML, CSS &amp; JavaScript</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
