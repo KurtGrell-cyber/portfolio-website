@@ -11,7 +11,7 @@ An extremely modern personal portfolio: an **animated Three.js 3D background** (
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
 </p>
 
-<a href="https://kurtgrell-cyber.github.io/portfolio-website/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://kurtgrell-cyber.github.io/kg-portfolio/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
 
 
 <img src="docs/screenshot.png" width="100%" alt="Portfolio website" />
@@ -37,8 +37,8 @@ An extremely modern personal portfolio: an **animated Three.js 3D background** (
 ## ▶️ Run it locally
 
 ```bash
-git clone https://github.com/KurtGrell-cyber/portfolio-website.git
-cd portfolio-website
+git clone https://github.com/KurtGrell-cyber/kg-portfolio.git
+cd kg-portfolio
 python -m http.server 8080   # → http://localhost:8080
 ```
 
@@ -47,7 +47,7 @@ Or open `index.html` directly (needs internet for the Three.js CDN; the Canvas f
 ## 📂 Structure
 
 ```
-portfolio-website/
+kg-portfolio/
 ├── index.html      # sections & content
 ├── style.css       # glassmorphism theme
 ├── script.js       # Three.js scene + typing + fallback
