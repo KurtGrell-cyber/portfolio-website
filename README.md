@@ -11,6 +11,9 @@ An extremely modern personal portfolio: an **animated Three.js 3D background** (
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
 </p>
 
+<a href="https://kurtgrell-cyber.github.io/portfolio-website/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
+
+
 <img src="docs/screenshot.png" width="100%" alt="Portfolio website" />
 
 </div>
